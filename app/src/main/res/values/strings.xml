@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">CP313 Lab Work</string>
+
+    <string name="go_to_second_screen">Go to Second Screen</string>
+    <string name="back">Back</string>
+
+    <string name="open_task_2">Task 2: Student Registration</string>
+    <string name="open_task_3">Task 3: Colour Picker</string>
+    <string name="open_task_4">Task 4: Implicit Intents</string>
+
+    <string name="full_name">Full Name</string>
+    <string name="reg_number">Registration Number</string>
+    <string name="select_course">Select Course</string>
+    <string name="submit">Submit</string>
+    <string name="student_details">Student Details</string>
+
+    <string name="no_colour_selected">No colour selected</string>
+    <string name="choose_colour">Choose Colour</string>
+    <string name="red">Red</string>
+    <string name="green">Green</string>
+    <string name="blue">Blue</string>
+
+    <string name="intents_hint">Enter a URL, phone number, or text</string>
+    <string name="open_website">Open Website</string>
+    <string name="dial_number">Dial Number</string>
+    <string name="share_text">Share Text</string>
+    <string name="send_email">Send Email</string>
+
+    <string name="error_empty_name">Please enter your full name</string>
+    <string name="error_empty_reg">Please enter your registration number</string>
+    <string name="error_empty_course">Please select a course</string>
+    <string name="error_empty_input">Please enter some text first</string>
+
+    <string-array name="courses">
+        <item>BSc Computer Science</item>
+        <item>BSc Software Engineering</item>
+        <item>BSc Information Technology</item>
+        <item>BSc Data Science</item>
+    </string-array>
+</resources>
